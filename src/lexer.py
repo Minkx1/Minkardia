@@ -4,7 +4,10 @@
 
 from typing import Optional
 
-from src.lex_structs import Token, TokenType, KEYWORDS, LexicalError
+from tokens import Token, TokenType, KEYWORDS
+
+
+class LexicalError(Exception): ...
 
 
 class Lexer:
@@ -150,9 +153,10 @@ class Lexer:
         return Token(TokenType.STRING, "".join(chunks), start_line, start_col)
 
     def parse_identifier(self) -> Token:
-        identifier = ""
         start_line = self.line
         start_char = self.char
+
+        identifier = ""
 
         while self.cur_char().isalnum() or self.cur_char() == "_":
             identifier += self.cur_char()

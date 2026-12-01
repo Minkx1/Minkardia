@@ -1,3 +1,7 @@
+"""
+Tokens types needed for lexer and etc.
+"""
+
 from dataclasses import dataclass
 from enum import Enum, auto
 from typing import Any
@@ -121,6 +125,3 @@ class Token:
     @property
     def pos(self) -> str:
         return f"{self.line}:{self.col}"
-
-
-class LexicalError(Exception): ...
