@@ -19,17 +19,19 @@ class TokenType(Enum):
     # Keywords
     IF = auto()
     ELSE = auto()
-    ELIF = auto()
+    WHILE = auto()
+    FOR = auto()
+    FUNCTION = auto()
+    RETURN = auto()
+    CLASS = auto()
+    TRY = auto()
+    EXCEPT = auto()
+
+    # Boolean
     TRUE = auto()
     FALSE = auto()
     AND = auto()
     OR = auto()
-
-    WHILE = auto()
-    FOR = auto()
-
-    TRY = auto()
-    EXCEPT = auto()
     NOT = auto()  # !
 
     # Operators
@@ -71,15 +73,15 @@ class TokenType(Enum):
 KEYWORDS = {
     "if": TokenType.IF,
     "else": TokenType.ELSE,
-    "elif": TokenType.ELIF,
     "true": TokenType.TRUE,
     "false": TokenType.FALSE,
     "or": TokenType.OR,
-    "||": TokenType.OR,
     "and": TokenType.AND,
-    "&&": TokenType.AND,
     "while": TokenType.WHILE,
     "for": TokenType.FOR,
+    "fn": TokenType.FUNCTION,
+    "return": TokenType.RETURN,
+    "class": TokenType.CLASS,
     "try": TokenType.TRY,
     "except": TokenType.EXCEPT,
     "not": TokenType.NOT,

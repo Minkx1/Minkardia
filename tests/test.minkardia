@@ -1,1 +1,69 @@
-a = 2 * (4-3);
+// Test file
+
+// Keywords and booleans
+if (true and not false or false) {
+    // нічого
+} else {
+    // інша гілка
+}
+
+while (false) {
+    // while-cycle
+}
+
+for (i = 0; i < 10; i += 1) {
+    // itteration
+}
+
+// try-except case
+try {
+    x = 10;
+} except {
+    x = 0;
+}
+
+// Numerics
+a = 0;
+b = 42;
+pi = 3.14;
+rate = 100.0;
+
+// Strings & escape-sequences
+s1 = "Hello, Minkardia!\n\t\"quoted\" and 'single'";
+s2 = 'Backslash \\ and null \0 and unknown \q';
+
+// Identifiers
+_private_var = 1;
+camelCaseVar2 = 2;
+
+// Operators
+sum_val = a + b;
+diff_val = b - a;
+inc_val += 5;
+dec_val -= 2;
+prod_val = a * b;
+pow_val = 2 ** 8;
+div_val = b / 2;
+mod_val = b % 3;
+
+eq_check = (a == b);
+neq_check = (a != b);
+lt_check = (a < b);
+le_check = (a <= b);
+gt_check = (a > b);
+ge_check = (a >= b);
+
+// containers
+arr = [1, 2, 3];
+mapping_key: value_item;
+some_dict = {"key1": value_1, "key2": "value_2", "bool_key": false};
+
+
+// functions and classes
+fn add(x: int, y: int) -> int {
+    return x + y;
+}
+
+class SampleClass {
+    field = 123;
+}

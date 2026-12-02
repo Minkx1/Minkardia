@@ -47,7 +47,10 @@ class Lexer:
         """Returns: current charecter or '\\0' """
         if self.eof or not self.code:
             return "\0"
-        return self.code[self.line][self.char]
+        line = self.code[self.line]
+        if self.char >= len(line):
+            return "\n"
+        return line[self.char]
 
     def peek_char(self):
         """Shows next character"""
