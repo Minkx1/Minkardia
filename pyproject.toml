@@ -5,7 +5,9 @@ description = "Test programming language built for shit."
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [{ name = "Minkx1", email = "zakalata.mark@gmail.com" }]
-dependencies = []
+dependencies = [
+    "typer"
+]
 
 [project.urls]
 Repository = "https://github.com/Minkx1/Minkardia"
