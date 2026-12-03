@@ -127,3 +127,7 @@ class Token:
     @property
     def pos(self) -> str:
         return f"{self.line}:{self.col}"
+
+    @property
+    def eof(self) -> bool:
+        return (self.type == TokenType.EOF)
