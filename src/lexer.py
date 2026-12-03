@@ -303,6 +303,7 @@ class Lexer:
 
         return self.tokens
 
-def tokenize(source: str | list[str]) -> list[Token]:
-    lexer = Lexer(source)
+def tokenize(source_file: str) -> list[Token]:
+    from pathlib import Path
+    lexer = Lexer(Path(source_file).read_text())
     return lexer.tokenize()

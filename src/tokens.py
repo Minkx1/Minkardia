@@ -1,5 +1,5 @@
 """
-Tokens types needed for lexer and etc.
+Tokens needed for lexer etc.
 """
 
 from dataclasses import dataclass

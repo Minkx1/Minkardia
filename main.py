@@ -1,18 +1,16 @@
-from pathlib import Path
 from typing import Literal
 
 import typer
 from rich import print as rprint
 
-from src.lexer import Lexer
+from src.lexer import tokenize
 
 
 app = typer.Typer()
 
 @app.command()
-def main(input: str, analyzer_level: Literal["lexic", "syntax", "semantic"]) -> None:
-    lexer = Lexer(Path(input).read_text(encoding='utf-8'))
-    tokens = lexer.tokenize()
+def main(source_file: str, analyzer_level: Literal["lexic", "syntax", "semantic"]) -> None:
+    tokens = tokenize(source_file)
     
     match analyzer_level:
         case "lexic":
